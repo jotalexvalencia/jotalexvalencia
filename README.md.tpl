@@ -1,55 +1,85 @@
-<h1 align="center"><b>Hello, I'm Jorge Alexander Valencia</b></h1>
+<h1 align="center"><b>¡Hola! Soy Jorge Alexander Valencia</b></h1>
 <p align="center">
-  <img src="https://github.com/jotalexvalencia/jotalexvalencia/assets/10563766/ecf83ee1-150c-44a1-8d6a-a2658e80c9b9" alt="Logo">
+  <b>Ingeniero de Sistemas | Especialista en Desarrollo de Software | .NET, Angular, Python y SQL</b>
 </p>
 
 <p align="center">
-  <img src="https://github.com/jotalexvalencia/jotalexvalencia/blob/main/motivation.gif" alt="Motivation">
+  <img src="https://github.com" alt="Logo JV" width="130">
 </p>
 
-## ✨ About Me
-- Full-Stack Developer with over 9 years of experience in IT.
-- Certified in Scrum, Requirement Engineering, and English (B2 Upper Intermediate).
-- Passionate about web and mobile development.
-- Currently mastering React Native, Angular, and cloud-based technologies.
-- Portfolio: [Check my Portfolio](https://jorgealexandervalenciavalenciadev.notion.site/Ingeniero-de-Sistemas-Especialista-en-Desarrollo-del-Software-bb90f81d44d64bf5b205fb23a4d15b2f)
-- Blog: [My Articles](https://jorgealexandervalencia.hashnode.dev/) on modern development technologies.
-   - Latest Article: %{{latest-article}}%
+<p align="center">
+  <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn"></a>
+  <a href="mailto:jorgealexandervalencia@gmail.com"><img src="https://shields.io" alt="Correo"></a>
+  <a href="https://netlify.app"><img src="https://shields.io" alt="Portafolio"></a>
+  <a href="https://hashnode.dev"><img src="https://shields.io" alt="Blog"></a>
+</p>
+
+<p align="center">
+  <img src="https://github.com" alt="Escritorio de desarrollo">
+</p>
+
+## 🚀 Sobre Mí
+- **Ingeniero de Sistemas** y **Especialista en Desarrollo del Software** con **más de 10 años de experiencia** en TI, complementados con 11 años previos de experiencia administrativa y operativa en el sector salud.
+- Enfocado en análisis, diseño y construcción de aplicaciones web y de escritorio, APIs REST, optimización de consultas en bases de datos y automatización de procesos operativos.
+- En proyectos propios trabajo con **.NET 10, Angular, Python/FastAPI, Docker, Azure Pipelines y modelos de lenguaje locales (Ollama)**.
+- **Idiomas:** Español (Nativo) | Inglés (Básico en formación activa).
+- **Último artículo publicado en el blog:** %{{latest-article}}%
 
 ---
 
-## 🚀 Skills
-### Programming Languages:
-- ![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python) 
-- ![JavaScript](https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript)
-- ![SQL](https://img.shields.io/badge/-SQL-333?style=flat&logo=sqlite)
+## 🛠 Stack Tecnológico y Habilidades
+*(Basado en experiencia laboral verificada y proyectos propios documentados en GitHub)*
 
-### Frameworks:
-- ![Angular](https://img.shields.io/badge/-Angular-333?style=flat&logo=angular)
-- ![React Native](https://img.shields.io/badge/-React%20Native-333?style=flat&logo=react)
-- ![ASP.NET Core](https://img.shields.io/badge/-ASP.NET%20Core-333?style=flat&logo=dotnet)
+### 💻 Backend y Lenguajes
+![C#](https://shields.io)
+![.NET](https://shields.io)
+![Python](https://shields.io)
+![FastAPI](https://shields.io)
+![Java](https://shields.io)
+![PHP](https://shields.io)
+![Visual Basic .NET](https://shields.io)
 
-### Databases:
-- ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333?style=flat&logo=postgresql)
-- ![SQL Server](https://img.shields.io/badge/-SQL%20Server-333?style=flat&logo=microsoftsqlserver)
-- ![Oracle](https://img.shields.io/badge/-Oracle-333?style=flat&logo=oracle)
+### 🎨 Frontend y Móvil
+![Angular](https://shields.io)
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![React Native](https://shields.io)
+![HTML5 y CSS3](https://shields.io)
 
-### Tools:
-- ![Git](https://img.shields.io/badge/-Git-333?style=flat&logo=git)
-- ![Visual Studio Code](https://img.shields.io/badge/-VS%20Code-333?style=flat&logo=visualstudiocode)
-- ![AWS Cloud9](https://img.shields.io/badge/-AWS%20Cloud9-333?style=flat&logo=amazonaws)
+### 🗄 Bases de Datos
+![SQL Server](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Oracle](https://shields.io)
+![MySQL](https://shields.io)
+
+### ☁ Contenedores, Nube y Herramientas
+![Docker](https://shields.io)
+![Azure](https://shields.io)
+![AWS](https://shields.io)
+![GitHub Actions](https://shields.io)
+![Ubuntu Linux](https://shields.io)
+![Git](https://shields.io)
 
 ---
 
-## 📊 Highlighted Projects
-### Sales Management System
-- Developed a REST API and an interactive frontend using Angular and ASP.NET Core.
-- Designed a dynamic dashboard and implemented custom user roles.
+## 📈 Proyectos Propios Destacados
+*(Todos los repositorios listados son proyectos propios verificables en GitHub)*
 
-### Music App - Spotify Mini Clone
-- Built a music player with playlists and streaming using React Native.
+- **Sistema de Gestión de Ventas y Facturación (Full Stack):** API REST en **.NET 10** (arquitectura en capas N-Tier, EF Core, autenticación JWT con Refresh Tokens persistentes, BCrypt, Rate Limiting y pruebas de integración con xUnit) + Frontend SPA en **Angular 16** + **Docker** multi-stage y **Azure Pipelines** (`APISistemaVenta` / `APPSISTEMAVENTA`).
+- **Pipeline ETL de Limpieza de Datos:** Ingestión y depuración automática de datos mediante método estadístico IQR desarrollado con **Python, Pandas, FastAPI, AWS S3 (Boto3) y GitHub Actions** (`limpieza-datos-python-pandas`).
+- **Agentes Locales con IA y Búsqueda Web:** Scripts y agentes locales con invocación de herramientas (*tool calling*) y búsqueda web en tiempo real (`duckduckgo-search` + BeautifulSoup) construidos con **Python y Ollama** (`ai-local-ollama-scripts`).
+- **App Móvil Reproductor de Audio en Background:** Reproductor de música móvil construido con **React Native CLI (TypeScript)** y `react-native-track-player` con soporte para controles en pantalla de bloqueo y Bluetooth (`ReactNativeSpotifyminiclone`).
 
-## 🚀 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jotalexvalencia&theme=synthwave&show_icons=true&hide_border=true&count_private=true)
+---
 
-For more projects, visit my GitHub: [GitHub Projects](https://github.com/jotalexvalencia).
+## 🎓 Educación y Certificaciones
+- **Especialista en Desarrollo del Software** — Universidad Católica de Pereira (2017)
+- **Ingeniero de Sistemas** — UNAD (2013)
+- **Scrum Foundation Professional Certificate (SFPC)** — CertiProf (2020)
+- **Auditor Interno de Calidad NTC ISO 9001** — SENA (2023)
+- **Ingeniería de Requisitos** — SENA / Fedesoft (2015)
+
+---
+
+## 📊 Estadísticas de GitHub
+![Estadísticas de GitHub](https://vercel.app)
