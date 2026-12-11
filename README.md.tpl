@@ -2,13 +2,13 @@
 
 **Ingeniero de Sistemas | Especialista en Desarrollo de Software | .NET, Angular, Python y SQL**
 
-![Logo JV](https://github.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Correo](https://shields.io)](mailto:jorgealexandervalencia@gmail.com)
-[![Portafolio](https://shields.io)](https://netlify.app)
-[![Blog](https://shields.io)](https://hashnode.dev)
+![Logo JV](./avatar.jpg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorgealexandervalencia/)
+[![Correo](https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jorgealexandervalencia@gmail.com)
+[![Portafolio](https://img.shields.io/badge/Portafolio_Netlify-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://alexandervalencia-dev.netlify.app)
+[![Blog](https://img.shields.io/badge/Blog_Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://jorgealexandervalencia.hashnode.dev/)
 
-![Escritorio de desarrollo](https://github.com)
+![Escritorio de desarrollo](./banner.jpg)
 
 ## 🚀 Sobre Mí
 
@@ -24,34 +24,34 @@ En proyectos propios trabajo con **.NET 10, Angular, Python/FastAPI, Docker, Azu
 ## 🛠 Stack Tecnológico y Habilidades
 
 ### 💻 Backend y Lenguajes
-- ![C#](https://shields.io)
-- ![.NET / ASP.NET Core](https://shields.io)
-- ![Python](https://shields.io)
-- ![FastAPI](https://shields.io)
-- ![Java](https://shields.io)
-- ![PHP](https://shields.io)
-- ![Visual Basic .NET](https://shields.io)
+- ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+- ![.NET / ASP.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+- ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+- ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+- ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+- ![Visual Basic .NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 ### 🎨 Frontend y Móvil
-- ![Angular](https://shields.io)
-- ![TypeScript](https://shields.io)
-- ![JavaScript](https://shields.io)
-- ![React Native](https://shields.io)
-- ![HTML5 & CSS3](https://shields.io)
+- ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+- ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+- ![HTML5 & CSS3](https://img.shields.io/badge/HTML5_%26_CSS3-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 ### 🗄 Bases de Datos
-- ![SQL Server](https://shields.io)
-- ![PostgreSQL](https://shields.io)
-- ![Oracle](https://shields.io)
-- ![MySQL](https://shields.io)
+- ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+- ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+- ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### ☁ Contenedores, Nube y Herramientas
-- ![Docker](https://shields.io)
-- ![Azure](https://shields.io)
-- ![AWS](https://shields.io)
-- ![GitHub Actions](https://shields.io)
-- ![Ubuntu Linux](https://shields.io)
-- ![Git](https://shields.io)
+- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+- ![Azure](https://img.shields.io/badge/Azure_App_Service_%26_Pipelines-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
+- ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+- ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+- ![Ubuntu Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+- ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
@@ -86,4 +86,4 @@ En proyectos propios trabajo con **.NET 10, Angular, Python/FastAPI, Docker, Azu
 
 ## 🚀 Estadísticas de GitHub
 
-![](https://vercel.app)
+![](https://github-readme-stats-fast.vercel.app/api?username=jotalexvalencia&show_icons=true)
